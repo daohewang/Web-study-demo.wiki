@@ -35,7 +35,7 @@
 
 ## 工具  
 - [ ] git  
-- [ ] github  
+- [x] github  
 - [ ] photoshop  
 - [ ] chrome developer tools  
 - [ ] Dreamweaver  
