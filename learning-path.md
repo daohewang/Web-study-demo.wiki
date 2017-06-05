@@ -39,7 +39,7 @@
 - [ ] photoshop  
 - [ ] chrome developer tools  
 - [ ] Dreamweaver  
-- [ ] StackOverflow
+- [x] Stack Overflow
 ##  相关技能  
 - [ ] HTTP  
 ## 模式/软件工程  
